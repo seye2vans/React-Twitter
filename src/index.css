@@ -1,0 +1,23 @@
+* {
+ 
+  /* box-sizing: border-box; */
+}
+
+:root {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #020617; /* dark navy background */
+  position: relative;
+}
+
+:root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: radial-gradient(
+    circle 500px at 50% 100px,
+    rgba(6, 182, 212, 0.4),
+    transparent
+  );
+}
